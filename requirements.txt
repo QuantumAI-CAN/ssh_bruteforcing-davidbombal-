@@ -406,7 +406,7 @@ uvicorn==0.17.6
 uvloop==0.16.0
 validators==0.20.0
 venusian==3.0.0
-virtualenv==20.15.0+ds
+virtualenv==20.36.1
 wafw00f==2.2.0
 wapiti3==3.0.4
 wcwidth==0.2.5
